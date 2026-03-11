@@ -1,0 +1,10 @@
+package org.example;
+
+public class UserService {
+    public boolean checkRegistrationAge(int age) {
+        if (age < 0) {
+            throw new IllegalArgumentException("Tuổi không được là số âm");
+        }
+        return age >= 18;
+    }
+}
